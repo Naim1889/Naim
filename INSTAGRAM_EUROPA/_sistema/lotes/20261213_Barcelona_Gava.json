@@ -1,0 +1,319 @@
+{
+ "lote": "20261213_Barcelona_Gava",
+ "ciudad": "Barcelona",
+ "look": "mediterraneo",
+ "fotos": {
+  "luces": {
+   "archivo": "IMG_1837.HEIC",
+   "look": "noche",
+   "ajustes": {
+    "sombras": 6,
+    "luces": -6,
+    "exposicion": 0.1
+   }
+  },
+  "calle": {
+   "archivo": "IMG_1835.HEIC",
+   "look": "noche",
+   "ajustes": {
+    "sombras": 8
+   }
+  },
+  "farola": {
+   "archivo": "IMG_1848.HEIC",
+   "look": "noche",
+   "ajustes": {
+    "sombras": 10,
+    "exposicion": 0.1
+   }
+  },
+  "neon": {
+   "archivo": "IMG_1846.HEIC",
+   "look": "noche",
+   "ajustes": {}
+  },
+  "gyozas": {
+   "ciudad": "Otros",
+   "archivo": "IMG_1824.HEIC",
+   "look": "gastronomia",
+   "ajustes": {}
+  },
+  "brocheta": {
+   "ciudad": "Otros",
+   "archivo": "IMG_1827.HEIC",
+   "look": "gastronomia",
+   "ajustes": {
+    "temperatura": -4
+   }
+  },
+  "sushi": {
+   "ciudad": "Otros",
+   "archivo": "IMG_1832.HEIC",
+   "look": "gastronomia",
+   "ajustes": {}
+  },
+  "cerdo": {
+   "ciudad": "Otros",
+   "archivo": "BEBA50B7.jpg",
+   "look": "gastronomia",
+   "ajustes": {
+    "temperatura": -8,
+    "exposicion": 0.1
+   }
+  },
+  "sol": {
+   "ciudad": "Gava",
+   "archivo": "IMG_1855.HEIC",
+   "ajustes": {
+    "rotar": -1.7,
+    "luces": -10
+   }
+  },
+  "orilla": {
+   "ciudad": "Gava",
+   "archivo": "IMG_1856.HEIC",
+   "ajustes": {}
+  },
+  "pareja": {
+   "ciudad": "Gava",
+   "archivo": "IMG_1865.HEIC",
+   "ajustes": {
+    "sombras": 10,
+    "hsl": {
+     "azules": {
+      "s": -8
+     }
+    }
+   }
+  },
+  "grupo": {
+   "ciudad": "Gava",
+   "archivo": "IMG_1860.HEIC",
+   "ajustes": {
+    "sombras": 6
+   }
+  },
+  "cartel": {
+   "ciudad": "Gava",
+   "archivo": "IMG_1852.HEIC",
+   "ajustes": {
+    "luces": -10
+   }
+  },
+  "paloma": {
+   "ciudad": "Gava",
+   "archivo": "IMG_1868.HEIC",
+   "ajustes": {
+    "luces": -12
+   }
+  },
+  "ocaso": {
+   "ciudad": "Gava",
+   "archivo": "IMG_1873.HEIC",
+   "ajustes": {
+    "rotar": -1.1,
+    "temperatura": -4,
+    "luces": -14
+   }
+  }
+ },
+ "historias": [
+  {
+   "layout": "portada",
+   "fotos": [
+    "luces"
+   ],
+   "texto": {
+    "ciudad": "Barcelona",
+    "sub": "12 · XII · 2026"
+   },
+   "params": {
+    "texto_pos": "superior",
+    "foco": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  {
+   "layout": "diptico",
+   "fotos": [
+    "calle",
+    "farola"
+   ],
+   "texto": {
+    "titulo": "Luces de diciembre",
+    "sub": "Barcelona"
+   },
+   "params": {
+    "fondo": "tinta",
+    "focos": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.55
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "editorial",
+   "fotos": [
+    "neon"
+   ],
+   "params": {
+    "fondo": "tinta",
+    "aspecto": 1.0,
+    "margen": 64,
+    "y": 520,
+    "foco": [
+     0.5,
+     0.62
+    ]
+   }
+  },
+  {
+   "layout": "rejilla",
+   "fotos": [
+    "gyozas",
+    "brocheta",
+    "sushi",
+    "cerdo"
+   ],
+   "texto": {
+    "sub": "Sobremesa"
+   },
+   "params": {
+    "fondo": "papel",
+    "focos": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "portada",
+   "fotos": [
+    "sol"
+   ],
+   "texto": {
+    "ciudad": "Gavà",
+    "sub": "41.2662° N · 2.0199° E"
+   },
+   "params": {
+    "texto_pos": "superior",
+    "alinear": "r"
+   }
+  },
+  {
+   "layout": "editorial",
+   "fotos": [
+    "orilla"
+   ],
+   "texto": {
+    "titulo": "El Mediterráneo en invierno",
+    "sub": "Gavà · 13 · XII"
+   },
+   "params": {
+    "fondo": "claro",
+    "foco": [
+     0.5,
+     0.6
+    ]
+   }
+  },
+  {
+   "layout": "rejilla",
+   "fotos": [
+    "grupo",
+    "cartel",
+    "paloma"
+   ],
+   "texto": {
+    "sub": "Momentos"
+   },
+   "params": {
+    "fondo": "papel",
+    "focos": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.12,
+      0.82
+     ],
+     [
+      0.5,
+      0.6
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "revista",
+   "fotos": [
+    "pareja"
+   ],
+   "texto": {
+    "titulo": "Domingo",
+    "sub": "Gavà"
+   },
+   "params": {
+    "fondo": "papel",
+    "ancho": 640,
+    "foco": [
+     0.5,
+     0.65
+    ]
+   }
+  },
+  {
+   "layout": "completa",
+   "fotos": [
+    "ocaso"
+   ],
+   "params": {
+    "foco": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ ],
+ "publicaciones": [
+  {
+   "foto": "luces"
+  },
+  {
+   "foto": "sol"
+  },
+  {
+   "foto": "ocaso"
+  },
+  {
+   "foto": "pareja",
+   "foco": [
+    0.5,
+    0.6
+   ]
+  }
+ ]
+}

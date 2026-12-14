@@ -1,0 +1,779 @@
+{
+ "parametros": {
+  "luces": {
+   "archivo": "IMG_1837.HEIC",
+   "parametros": {
+    "_descripcion": "Noche e interiores: sombras profundas, luces cálidas controladas, sin amplificar ruido.",
+    "contraste": 14,
+    "luces": -36,
+    "sombras": 10,
+    "negros": -8,
+    "levantar_negros": 0.012,
+    "vibrance": 2,
+    "saturacion": -12,
+    "reducir_ruido": 0.4,
+    "hsl": {
+     "naranjas": {
+      "s": -10
+     },
+     "amarillos": {
+      "s": -18
+     },
+     "azules": {
+      "s": -16
+     }
+    },
+    "grano": 0.35,
+    "nitidez": 0.25,
+    "exposicion": 0.1
+   },
+   "geometria": {}
+  },
+  "calle": {
+   "archivo": "IMG_1835.HEIC",
+   "parametros": {
+    "_descripcion": "Noche e interiores: sombras profundas, luces cálidas controladas, sin amplificar ruido.",
+    "contraste": 14,
+    "luces": -30,
+    "sombras": 12,
+    "negros": -8,
+    "levantar_negros": 0.012,
+    "vibrance": 2,
+    "saturacion": -12,
+    "reducir_ruido": 0.4,
+    "hsl": {
+     "naranjas": {
+      "s": -10
+     },
+     "amarillos": {
+      "s": -18
+     },
+     "azules": {
+      "s": -16
+     }
+    },
+    "grano": 0.35,
+    "nitidez": 0.25
+   },
+   "geometria": {}
+  },
+  "farola": {
+   "archivo": "IMG_1848.HEIC",
+   "parametros": {
+    "_descripcion": "Noche e interiores: sombras profundas, luces cálidas controladas, sin amplificar ruido.",
+    "contraste": 14,
+    "luces": -30,
+    "sombras": 14,
+    "negros": -8,
+    "levantar_negros": 0.012,
+    "vibrance": 2,
+    "saturacion": -12,
+    "reducir_ruido": 0.4,
+    "hsl": {
+     "naranjas": {
+      "s": -10
+     },
+     "amarillos": {
+      "s": -18
+     },
+     "azules": {
+      "s": -16
+     }
+    },
+    "grano": 0.35,
+    "nitidez": 0.25,
+    "exposicion": 0.1
+   },
+   "geometria": {}
+  },
+  "neon": {
+   "archivo": "IMG_1846.HEIC",
+   "parametros": {
+    "_descripcion": "Noche e interiores: sombras profundas, luces cálidas controladas, sin amplificar ruido.",
+    "contraste": 14,
+    "luces": -30,
+    "sombras": 4,
+    "negros": -8,
+    "levantar_negros": 0.012,
+    "vibrance": 2,
+    "saturacion": -12,
+    "reducir_ruido": 0.4,
+    "hsl": {
+     "naranjas": {
+      "s": -10
+     },
+     "amarillos": {
+      "s": -18
+     },
+     "azules": {
+      "s": -16
+     }
+    },
+    "grano": 0.35,
+    "nitidez": 0.25
+   },
+   "geometria": {}
+  },
+  "gyozas": {
+   "archivo": "IMG_1824.HEIC",
+   "parametros": {
+    "_descripcion": "Gastronomía: blancos neutros, textura, calidez moderada.",
+    "wb_auto": 0.5,
+    "temperatura": 4,
+    "contraste": 14,
+    "luces": -18,
+    "sombras": 10,
+    "claridad": 10,
+    "vibrance": 12,
+    "saturacion": -2,
+    "levantar_negros": 0.01,
+    "hsl": {
+     "verdes": {
+      "s": -10
+     }
+    },
+    "grano": 0.15,
+    "nitidez": 0.45
+   },
+   "geometria": {}
+  },
+  "brocheta": {
+   "archivo": "IMG_1827.HEIC",
+   "parametros": {
+    "_descripcion": "Gastronomía: blancos neutros, textura, calidez moderada.",
+    "wb_auto": 0.5,
+    "temperatura": 0,
+    "contraste": 14,
+    "luces": -18,
+    "sombras": 10,
+    "claridad": 10,
+    "vibrance": 12,
+    "saturacion": -2,
+    "levantar_negros": 0.01,
+    "hsl": {
+     "verdes": {
+      "s": -10
+     }
+    },
+    "grano": 0.15,
+    "nitidez": 0.45
+   },
+   "geometria": {}
+  },
+  "sushi": {
+   "archivo": "IMG_1832.HEIC",
+   "parametros": {
+    "_descripcion": "Gastronomía: blancos neutros, textura, calidez moderada.",
+    "wb_auto": 0.5,
+    "temperatura": 4,
+    "contraste": 14,
+    "luces": -18,
+    "sombras": 10,
+    "claridad": 10,
+    "vibrance": 12,
+    "saturacion": -2,
+    "levantar_negros": 0.01,
+    "hsl": {
+     "verdes": {
+      "s": -10
+     }
+    },
+    "grano": 0.15,
+    "nitidez": 0.45
+   },
+   "geometria": {}
+  },
+  "cerdo": {
+   "archivo": "BEBA50B7.jpg",
+   "parametros": {
+    "_descripcion": "Gastronomía: blancos neutros, textura, calidez moderada.",
+    "wb_auto": 0.5,
+    "temperatura": -4,
+    "contraste": 14,
+    "luces": -18,
+    "sombras": 10,
+    "claridad": 10,
+    "vibrance": 12,
+    "saturacion": -2,
+    "levantar_negros": 0.01,
+    "hsl": {
+     "verdes": {
+      "s": -10
+     }
+    },
+    "grano": 0.15,
+    "nitidez": 0.45,
+    "exposicion": 0.1
+   },
+   "geometria": {}
+  },
+  "sol": {
+   "archivo": "IMG_1855.HEIC",
+   "parametros": {
+    "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+    "temperatura": 6,
+    "contraste": 16,
+    "luces": -36,
+    "sombras": 14,
+    "levantar_negros": 0.02,
+    "vibrance": 10,
+    "saturacion": -4,
+    "hsl": {
+     "naranjas": {
+      "s": -4,
+      "l": 4
+     },
+     "amarillos": {
+      "s": -14
+     },
+     "verdes": {
+      "s": -28,
+      "l": -8,
+      "h": -8
+     },
+     "aguas": {
+      "s": -12,
+      "h": 6
+     },
+     "azules": {
+      "s": -10,
+      "l": -6
+     }
+    },
+    "split": {
+     "sombras": [
+      116,
+      128,
+      138
+     ],
+     "luces": [
+      146,
+      128,
+      108
+     ],
+     "fuerza": 0.6
+    },
+    "grano": 0.25,
+    "nitidez": 0.35,
+    "rotar": -1.7
+   },
+   "geometria": {}
+  },
+  "orilla": {
+   "archivo": "IMG_1856.HEIC",
+   "parametros": {
+    "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+    "temperatura": 6,
+    "contraste": 16,
+    "luces": -26,
+    "sombras": 14,
+    "levantar_negros": 0.02,
+    "vibrance": 10,
+    "saturacion": -4,
+    "hsl": {
+     "naranjas": {
+      "s": -4,
+      "l": 4
+     },
+     "amarillos": {
+      "s": -14
+     },
+     "verdes": {
+      "s": -28,
+      "l": -8,
+      "h": -8
+     },
+     "aguas": {
+      "s": -12,
+      "h": 6
+     },
+     "azules": {
+      "s": -10,
+      "l": -6
+     }
+    },
+    "split": {
+     "sombras": [
+      116,
+      128,
+      138
+     ],
+     "luces": [
+      146,
+      128,
+      108
+     ],
+     "fuerza": 0.6
+    },
+    "grano": 0.25,
+    "nitidez": 0.35
+   },
+   "geometria": {}
+  },
+  "pareja": {
+   "archivo": "IMG_1865.HEIC",
+   "parametros": {
+    "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+    "temperatura": 6,
+    "contraste": 16,
+    "luces": -26,
+    "sombras": 24,
+    "levantar_negros": 0.02,
+    "vibrance": 10,
+    "saturacion": -4,
+    "hsl": {
+     "naranjas": {
+      "s": -4,
+      "l": 4
+     },
+     "amarillos": {
+      "s": -14
+     },
+     "verdes": {
+      "s": -28,
+      "l": -8,
+      "h": -8
+     },
+     "aguas": {
+      "s": -12,
+      "h": 6
+     },
+     "azules": {
+      "s": -8,
+      "l": -6
+     }
+    },
+    "split": {
+     "sombras": [
+      116,
+      128,
+      138
+     ],
+     "luces": [
+      146,
+      128,
+      108
+     ],
+     "fuerza": 0.6
+    },
+    "grano": 0.25,
+    "nitidez": 0.35
+   },
+   "geometria": {}
+  },
+  "grupo": {
+   "archivo": "IMG_1860.HEIC",
+   "parametros": {
+    "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+    "temperatura": 6,
+    "contraste": 16,
+    "luces": -26,
+    "sombras": 20,
+    "levantar_negros": 0.02,
+    "vibrance": 10,
+    "saturacion": -4,
+    "hsl": {
+     "naranjas": {
+      "s": -4,
+      "l": 4
+     },
+     "amarillos": {
+      "s": -14
+     },
+     "verdes": {
+      "s": -28,
+      "l": -8,
+      "h": -8
+     },
+     "aguas": {
+      "s": -12,
+      "h": 6
+     },
+     "azules": {
+      "s": -10,
+      "l": -6
+     }
+    },
+    "split": {
+     "sombras": [
+      116,
+      128,
+      138
+     ],
+     "luces": [
+      146,
+      128,
+      108
+     ],
+     "fuerza": 0.6
+    },
+    "grano": 0.25,
+    "nitidez": 0.35
+   },
+   "geometria": {}
+  },
+  "cartel": {
+   "archivo": "IMG_1852.HEIC",
+   "parametros": {
+    "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+    "temperatura": 6,
+    "contraste": 16,
+    "luces": -36,
+    "sombras": 14,
+    "levantar_negros": 0.02,
+    "vibrance": 10,
+    "saturacion": -4,
+    "hsl": {
+     "naranjas": {
+      "s": -4,
+      "l": 4
+     },
+     "amarillos": {
+      "s": -14
+     },
+     "verdes": {
+      "s": -28,
+      "l": -8,
+      "h": -8
+     },
+     "aguas": {
+      "s": -12,
+      "h": 6
+     },
+     "azules": {
+      "s": -10,
+      "l": -6
+     }
+    },
+    "split": {
+     "sombras": [
+      116,
+      128,
+      138
+     ],
+     "luces": [
+      146,
+      128,
+      108
+     ],
+     "fuerza": 0.6
+    },
+    "grano": 0.25,
+    "nitidez": 0.35
+   },
+   "geometria": {}
+  },
+  "paloma": {
+   "archivo": "IMG_1868.HEIC",
+   "parametros": {
+    "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+    "temperatura": 6,
+    "contraste": 16,
+    "luces": -38,
+    "sombras": 14,
+    "levantar_negros": 0.02,
+    "vibrance": 10,
+    "saturacion": -4,
+    "hsl": {
+     "naranjas": {
+      "s": -4,
+      "l": 4
+     },
+     "amarillos": {
+      "s": -14
+     },
+     "verdes": {
+      "s": -28,
+      "l": -8,
+      "h": -8
+     },
+     "aguas": {
+      "s": -12,
+      "h": 6
+     },
+     "azules": {
+      "s": -10,
+      "l": -6
+     }
+    },
+    "split": {
+     "sombras": [
+      116,
+      128,
+      138
+     ],
+     "luces": [
+      146,
+      128,
+      108
+     ],
+     "fuerza": 0.6
+    },
+    "grano": 0.25,
+    "nitidez": 0.35
+   },
+   "geometria": {}
+  },
+  "ocaso": {
+   "archivo": "IMG_1873.HEIC",
+   "parametros": {
+    "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+    "temperatura": 2,
+    "contraste": 16,
+    "luces": -40,
+    "sombras": 14,
+    "levantar_negros": 0.02,
+    "vibrance": 10,
+    "saturacion": -4,
+    "hsl": {
+     "naranjas": {
+      "s": -4,
+      "l": 4
+     },
+     "amarillos": {
+      "s": -14
+     },
+     "verdes": {
+      "s": -28,
+      "l": -8,
+      "h": -8
+     },
+     "aguas": {
+      "s": -12,
+      "h": 6
+     },
+     "azules": {
+      "s": -10,
+      "l": -6
+     }
+    },
+    "split": {
+     "sombras": [
+      116,
+      128,
+      138
+     ],
+     "luces": [
+      146,
+      128,
+      108
+     ],
+     "fuerza": 0.6
+    },
+    "grano": 0.25,
+    "nitidez": 0.35,
+    "rotar": -1.1
+   },
+   "geometria": {}
+  }
+ },
+ "historias": [
+  {
+   "n": 1,
+   "layout": "portada",
+   "fotos": [
+    "luces"
+   ],
+   "texto": [
+    {
+     "texto": "Barcelona / 12 · XII · 2026",
+     "contraste": "16.57",
+     "velo": 0.0,
+     "caja": [
+      248,
+      320,
+      831,
+      481
+     ]
+    }
+   ],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.57
+   }
+  },
+  {
+   "n": 2,
+   "layout": "diptico",
+   "fotos": [
+    "calle",
+    "farola"
+   ],
+   "texto": [
+    {
+     "texto": "Luces de diciembre / BARCELONA",
+     "contraste": "16.3",
+     "velo": 0.0,
+     "caja": [
+      64,
+      1170,
+      348,
+      1235
+     ]
+    }
+   ],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.43
+   }
+  },
+  {
+   "n": 3,
+   "layout": "editorial",
+   "fotos": [
+    "neon"
+   ],
+   "texto": [],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.24
+   }
+  },
+  {
+   "n": 4,
+   "layout": "rejilla",
+   "fotos": [
+    "gyozas",
+    "brocheta",
+    "sushi",
+    "cerdo"
+   ],
+   "texto": [
+    {
+     "texto": "SOBREMESA",
+     "contraste": "16.32",
+     "velo": 0.0,
+     "caja": [
+      64,
+      272,
+      226,
+      287
+     ]
+    }
+   ],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.61
+   }
+  },
+  {
+   "n": 5,
+   "layout": "portada",
+   "fotos": [
+    "sol"
+   ],
+   "texto": [
+    {
+     "texto": "Gavà / 41.2662° N · 2.0199° E",
+     "contraste": "4.62",
+     "velo": 0.05,
+     "caja": [
+      651,
+      320,
+      1000,
+      483
+     ]
+    }
+   ],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.55
+   }
+  },
+  {
+   "n": 6,
+   "layout": "editorial",
+   "fotos": [
+    "orilla"
+   ],
+   "texto": [
+    {
+     "texto": "El Mediterráneo en invierno / GAVÀ · 13 · XII",
+     "contraste": "15.41",
+     "velo": 0.0,
+     "caja": [
+      96,
+      1466,
+      582,
+      1545
+     ]
+    }
+   ],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.32
+   }
+  },
+  {
+   "n": 7,
+   "layout": "rejilla",
+   "fotos": [
+    "grupo",
+    "cartel",
+    "paloma"
+   ],
+   "texto": [
+    {
+     "texto": "MOMENTOS",
+     "contraste": "16.32",
+     "velo": 0.0,
+     "caja": [
+      64,
+      272,
+      218,
+      287
+     ]
+    }
+   ],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.56
+   }
+  },
+  {
+   "n": 8,
+   "layout": "revista",
+   "fotos": [
+    "pareja"
+   ],
+   "texto": [
+    {
+     "texto": "Domingo / GAVÀ",
+     "contraste": "16.31",
+     "velo": 0.0,
+     "caja": [
+      467,
+      1334,
+      612,
+      1412
+     ]
+    }
+   ],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.18
+   }
+  },
+  {
+   "n": 9,
+   "layout": "completa",
+   "fotos": [
+    "ocaso"
+   ],
+   "texto": [],
+   "qa": {
+    "ok": true,
+    "problemas": [],
+    "mb": 0.54
+   }
+  }
+ ]
+}

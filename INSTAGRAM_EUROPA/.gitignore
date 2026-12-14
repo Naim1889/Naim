@@ -6,3 +6,7 @@ __pycache__/
 !00_ORIGINALES/**/
 !00_ORIGINALES/**/.gitkeep
 !00_ORIGINALES/**/_registro.json
+# Copias duplicadas dentro del paquete de exportación (ya están en 01/02/04)
+06_EXPORTACIONES/*/editadas/
+06_EXPORTACIONES/*/historias/
+06_EXPORTACIONES/*/feed/

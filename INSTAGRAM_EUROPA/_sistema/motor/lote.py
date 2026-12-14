@@ -29,18 +29,22 @@ from revelado import acabado, cargar_look, encuadrar, fusionar, redimensionar, r
 def ejecutar(guion_ruta: Path):
     g = json.loads(guion_ruta.read_text(encoding="utf-8"))
     lote, ciudad = g["lote"], g["ciudad"]
-    look = cargar_look(g.get("look"))
     salida = EXPORTACIONES / lote
-    registro_path = ORIGINALES / ciudad / "_registro.json"
-    registro = json.loads(registro_path.read_text()) if registro_path.exists() else {}
+    looks = {}
 
     # 1. Revelado
     reveladas, parametros = {}, {}
     for clave, f in g["fotos"].items():
-        ruta = ORIGINALES / ciudad / f["archivo"]
+        carpeta = ORIGINALES / f.get("ciudad", ciudad)
+        ruta = carpeta / f["archivo"]
+        reg_path = carpeta / "_registro.json"
+        registro = json.loads(reg_path.read_text()) if reg_path.exists() else {}
         antes = sha256(ruta)
         img, _ = cargar(ruta)
-        p = fusionar(look, f.get("ajustes", {}))
+        nombre_look = f.get("look", g.get("look"))
+        if nombre_look not in looks:
+            looks[nombre_look] = cargar_look(nombre_look)
+        p = fusionar(looks[nombre_look], f.get("ajustes", {}))
         img, info = revelar(img, p)
         reveladas[clave] = img
         parametros[clave] = {"archivo": f["archivo"], "parametros": p, "geometria": info}

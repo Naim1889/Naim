@@ -56,6 +56,7 @@ _P3_A_SRGB = np.array(
 
 # ---------------------------------------------------------------- color
 def a_lineal(x: np.ndarray) -> np.ndarray:
+    x = np.clip(x, 0.0, None)
     return np.where(x <= 0.04045, x / 12.92, ((x + 0.055) / 1.055) ** 2.4)
 
 

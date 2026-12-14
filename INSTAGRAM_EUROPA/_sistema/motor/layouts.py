@@ -176,7 +176,7 @@ def portada(fotos, t, p):
     alto_aprox = int(t.get("tam", 150) * 0.68) + (60 if t.get("sub") else 0)
     y = {"superior": SEGURA_SUP + 70, "centro": H // 2 - alto_aprox // 2}.get(pos, SEGURA_INF - 60 - alto_aprox)
     ancla = p.get("alinear", "c")
-    x = W // 2 if ancla == "c" else M + 16
+    x = {"c": W // 2, "r": W - M - 16}.get(ancla, M + 16)
     return c, [bloque(lineas, x, y, ancla, True)]
 
 
