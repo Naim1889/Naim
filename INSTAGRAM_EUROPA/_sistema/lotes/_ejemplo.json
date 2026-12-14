@@ -1,0 +1,19 @@
+{
+  "lote": "_ejemplo", "ciudad": "Ejemplo", "look": "mediterraneo",
+  "fotos": {
+    "fachada": {"archivo": "home.jpg", "ajustes": {"luces": -10}},
+    "edificio": {"archivo": "building.jpg", "ajustes": {"look_override": null}},
+    "fruta": {"archivo": "fruits.jpg", "ajustes": {"exposicion": 0.35, "sombras": 10}},
+    "ciudad": {"archivo": "aero1.jpg", "ajustes": {"contraste": 10, "wb_auto": 0.4}},
+    "calle": {"archivo": "graf1.png", "ajustes": {"saturacion": -10}}
+  },
+  "historias": [
+    {"layout": "portada", "fotos": ["fachada"], "texto": {"ciudad": "Prueba", "sub": "41.3874° N · 2.1686° E"}, "params": {"foco": [0.6, 0.5]}},
+    {"layout": "editorial", "fotos": ["edificio"], "texto": {"titulo": "La mañana en la ciudad", "sub": "Arquitectura · Prueba"}},
+    {"layout": "diptico", "fotos": ["fachada", "fruta"], "texto": {"titulo": "Detalles", "sub": "Mercado"}},
+    {"layout": "rejilla", "fotos": ["fruta", "calle", "edificio"], "texto": {"sub": "Un día en Prueba"}},
+    {"layout": "revista", "fotos": ["calle"], "texto": {"titulo": "Arte urbano", "sub": "Prueba"}},
+    {"layout": "completa", "fotos": ["ciudad"], "texto": {"titulo": "Desde arriba", "sub": "Prueba"}}
+  ],
+  "publicaciones": [{"foto": "fachada"}]
+}

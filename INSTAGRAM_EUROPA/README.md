@@ -1,7 +1,6 @@
 # INSTAGRAM_EUROPA — Arquitectura técnica y sistema de trabajo
 
-> Estado: **estructura creada, pipeline pendiente de aprobación.** No se instaló nada ni se publicó nada.
-> Fecha: 2026-12-13
+> Estado: **sistema operativo y probado de punta a punta** (2026-12-14). Nada se publica en Instagram sin autorización.
 
 ---
 
@@ -132,9 +131,9 @@ En `06_EXPORTACIONES/<AAAAMMDD>_<Ciudad>/`:
 
 ---
 
-## 6. Qué necesito que apruebes
+## 6. Dependencias y entrega de fotos
 
-### 6.1 Instalaciones (solo Python, en el contenedor, ~70 MB)
+### 6.1 Instalaciones (aprobadas e instaladas; gratuitas y de código abierto)
 
 | Paquete | Por qué | Sin él |
 |---|---|---|
@@ -157,8 +156,26 @@ Alternativas: subirlas directamente a este chat (práctico para lotes chicos) o 
 
 ---
 
-## 7. Próximos pasos
+## 7. Uso del motor (`_sistema/motor/`)
 
-1. Aprobás instalaciones y método de entrega.
-2. Construyo el pipeline (`_sistema/`) y lo pruebo de punta a punta.
-3. Me enviás el primer lote → recibís la primera propuesta completa.
+| Módulo | Función |
+|---|---|
+| `comun.py` | Rutas, carga con gestión de color (HEIC, Display P3 → sRGB), exportación JPEG sRGB, tipografía con tracking |
+| `revelado.py` | Revelado en coma flotante: exposición, balance de blancos, luces/sombras sin halos, curva, claridad, vibrance con protección de piel, HSL por bandas, split toning, grano, nitidez de salida |
+| `perspectiva.py` | Detección y corrección de verticales convergentes (probada: 12,4° → 0°) |
+| `layouts.py` | 6 composiciones: `portada`, `completa`, `editorial`, `diptico`, `rejilla`, `revista`. Color de texto y velo automáticos según legibilidad real |
+| `qa.py` | Control de calidad: 1080×1920, sRGB, zonas seguras, contraste ≥ 4.5, posterización, peso |
+| `ingesta.py` | Registro de originales (checksum + EXIF), métricas, hoja de contacto, detección de casi duplicados |
+| `lote.py` | Ejecuta un guion de lote (`_sistema/lotes/*.json`) y genera todo el paquete de exportación |
+
+```bash
+./_sistema/instalar.sh                       # tras un reinicio del contenedor
+cd _sistema/motor
+python3 ingesta.py <fotos...> --ciudad Barcelona
+python3 lote.py ../lotes/20261214_Barcelona.json
+```
+
+`_sistema/lotes/_ejemplo.json` muestra la sintaxis completa de un guion.
+Looks disponibles: `base`, `mediterraneo`, `continental`, `noche`, `gastronomia`.
+
+Los originales **no se suben al repositorio** (viven en tu teléfono / Drive); sí su registro de checksums.

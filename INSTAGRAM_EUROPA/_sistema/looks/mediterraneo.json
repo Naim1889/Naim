@@ -1,0 +1,9 @@
+{
+  "_descripcion": "Barcelona, costa, sur de Italia: luz cálida, ocres y piedra respetados, azul del mar sin saturar.",
+  "temperatura": 6, "contraste": 16, "luces": -26, "sombras": 14, "levantar_negros": 0.02,
+  "vibrance": 10, "saturacion": -4,
+  "hsl": {"naranjas": {"s": -4, "l": 4}, "amarillos": {"s": -14}, "verdes": {"s": -28, "l": -8, "h": -8},
+          "aguas": {"s": -12, "h": 6}, "azules": {"s": -10, "l": -6}},
+  "split": {"sombras": [116, 128, 138], "luces": [146, 128, 108], "fuerza": 0.6},
+  "grano": 0.25, "nitidez": 0.35
+}

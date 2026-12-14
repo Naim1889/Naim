@@ -1,0 +1,7 @@
+{
+  "_descripcion": "Noche e interiores: sombras profundas, luces cálidas controladas, sin amplificar ruido.",
+  "contraste": 14, "luces": -30, "sombras": 4, "negros": -8, "levantar_negros": 0.012,
+  "vibrance": 2, "saturacion": -12, "reducir_ruido": 0.4,
+  "hsl": {"naranjas": {"s": -10}, "amarillos": {"s": -18}, "azules": {"s": -16}},
+  "grano": 0.35, "nitidez": 0.25
+}

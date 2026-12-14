@@ -1,0 +1,7 @@
+{
+  "_descripcion": "Gastronomía: blancos neutros, textura, calidez moderada.",
+  "wb_auto": 0.5, "temperatura": 4, "contraste": 14, "luces": -18, "sombras": 10, "claridad": 10,
+  "vibrance": 12, "saturacion": -2, "levantar_negros": 0.01,
+  "hsl": {"verdes": {"s": -10}},
+  "grano": 0.15, "nitidez": 0.45
+}

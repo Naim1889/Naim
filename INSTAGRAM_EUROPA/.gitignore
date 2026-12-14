@@ -1,0 +1,8 @@
+# Previsualizaciones internas
+_trabajo/
+__pycache__/
+# Los originales viven en tu teléfono / Drive; no se suben al repositorio
+00_ORIGINALES/**/*
+!00_ORIGINALES/**/
+!00_ORIGINALES/**/.gitkeep
+!00_ORIGINALES/**/_registro.json

@@ -1,0 +1,8 @@
+{
+  "_descripcion": "Look base de la marca: contraste medio, negros de película, color contenido, piel natural.",
+  "contraste": 18, "luces": -22, "sombras": 12, "levantar_negros": 0.018,
+  "vibrance": 8, "saturacion": -6,
+  "hsl": {"verdes": {"s": -22, "l": -6, "h": -6}, "azules": {"s": -12, "l": -4}, "aguas": {"s": -15}},
+  "split": {"sombras": [118, 128, 140], "luces": [140, 128, 112], "fuerza": 0.5},
+  "grano": 0.25, "nitidez": 0.35
+}

@@ -1,0 +1,8 @@
+{
+  "_descripcion": "Madrid, París, norte de Italia: neutro-frío en sombras, piedra limpia, más estructura en arquitectura.",
+  "temperatura": -2, "contraste": 22, "luces": -20, "sombras": 10, "levantar_negros": 0.015, "claridad": 8,
+  "vibrance": 4, "saturacion": -10,
+  "hsl": {"verdes": {"s": -30, "l": -8}, "azules": {"s": -14, "l": -6}, "amarillos": {"s": -12}},
+  "split": {"sombras": [112, 126, 146], "luces": [138, 130, 118], "fuerza": 0.55},
+  "grano": 0.2, "nitidez": 0.4
+}
